@@ -1,0 +1,6 @@
+@eQ.Gold.Vista.API_HostAddress = http://localhost:5204
+
+GET {{eQ.Gold.Vista.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
